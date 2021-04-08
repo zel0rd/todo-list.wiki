@@ -15,7 +15,9 @@
 
 
 # Description Rule 정의
-- 친절한 설명
+- 반드시 빼먹지 말고 사용하기
+- 한글을 사용한 친절한 설명
+- 최대한 길게 써주시면 감사!
 
 ### Example
 commit message : [ADD] upload file index.js  
